@@ -11,6 +11,8 @@
 
 > 所有配置都是在这台机器上实测过的。默认系统：**macOS 14.8.9 Sonoma（Build 23J631）**，引导 **OpenCore 1.0.8**，SMBIOS **MacPro7,1**。
 
+> English summary: [README.en.md](README.en.md)
+
 ---
 
 ## 目录
